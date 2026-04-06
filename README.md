@@ -134,5 +134,3 @@ All analytical pages (General View, Sales Mode Analysis, Age Group Analysis) sha
 For questions or assistance, refer to the **Help and Support** page within the dashboard, which includes direct contact details and a downloadable user guide.
 
 ---
-
-> **Note:** This dashboard is intended for internal business analysis. Ensure data connections are updated to point to your live data source before publishing to Power BI Service.
